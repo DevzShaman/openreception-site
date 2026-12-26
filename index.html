@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenReception — Offline front desk software for Windows</title>
+<meta name="description" content="Explore visitor check-in, appointments and a live queue in an offline Windows reception app.">
+<link rel="icon" href="mark.png"><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><a class="brand" href="#top"><img alt="" src="mark.png">OpenReception</a><a href="#features">Features</a><a href="#questions">FAQ</a><a class="outline" href="#preview">Product tour ↘</a></nav></header>
+<main id="top"><section class="hero"><div class="tag"><i></i> WINDOWS DESKTOP &nbsp; / &nbsp; OFFLINE FIRST</div>
+<h1>A calmer <em>front desk.</em></h1>
+<p>Welcome visitors, book appointments and manage the queue from one Windows workstation, even when the internet goes down.</p>
+<div class="buttons"><a class="action" href="#preview">Explore the app <b>↓</b></a><a href="#visit">Try a check-in <b>↗</b></a></div>
+<div class="tour" id="preview"><div class="tabs" aria-label="Product screenshots">
+<button aria-pressed="true" data-img="overview">Overview</button><button aria-pressed="false" data-img="work-visit">Check-in</button><button aria-pressed="false" data-img="lobby">Lobby</button><button aria-pressed="false" data-img="languages">Languages</button></div>
+<div class="frame"><img id="shot" src="overview.png" alt="Reception dashboard showing the live queue and appointments" width="1280" height="800"></div></div></section>
+<section id="features"><div class="tag">AT THE DESK</div><h2>From arrival to handover</h2>
+<div class="columns"><article><span>01 &nbsp; / &nbsp; ARRIVALS</span><h3>Check in a visitor</h3><p>Choose an employee, a team or a role. For a general enquiry, skip the host and record the reason for the visit.</p></article>
+<article><span>02 &nbsp; / &nbsp; WAITING</span><h3>Call the next token</h3><p>Keep names at the desk. The separate lobby display shows queue numbers and pauses when the desk locks.</p></article>
+<article><span>03 &nbsp; / &nbsp; HANDOVER</span><h3>Leave a clear record</h3><p>Review outstanding visits, record a shift handover and export reports for the next person on duty.</p></article></div></section>
+<section id="visit"><div><div class="tag">INTERACTIVE EXAMPLE</div><h2>Who are they<br>here to see?</h2><p>Try a work visit or a walk-in. This illustration uses fictional details and saves nothing.</p></div>
+<form><h3>New visitor</h3><label>Who are they meeting? (optional)<select id="host"><option>Senior management</option><option>Site supervisor</option><option>Project manager</option><option value="">No specific person</option></select></label><label>Purpose<select id="purpose"><option>Work-related visit</option><option>Interview</option><option>Delivery</option><option>Site visit</option></select></label><button class="action">Preview check-in →</button><output aria-live="polite"></output></form></section>
+<section id="questions"><div class="tag">GOOD TO KNOW</div><h2>Common questions</h2>
+<details><summary>Can I download OpenReception?</summary><p>The Windows x64 evaluation build is currently private and unsigned. Public downloads are not available yet. The product tour above uses fictional records.</p></details>
+<details><summary>Where are records stored?</summary><p>The desktop app uses a local encrypted database tied to the Windows profile. Keep backup recovery codes separate and protect exported reports.</p></details>
+<details><summary>Which languages are available?</summary><p>Search for English, Hindi, Marathi, Gujarati, Tamil or Spanish on the setup screen. Translation coverage varies. Some labels and advanced screens remain in English.</p></details>
+<details><summary>Can I tailor it to my workplace?</summary><p>Start with one of eleven profiles, including clinics, construction sites and corporate offices. Choose registers and add fields for your team.</p></details></section></main>
+<footer><a class="brand" href="#top"><img alt="" src="mark.png">OpenReception</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const shot=document.querySelector('#shot'),buttons=document.querySelectorAll('.tabs button');
+buttons.forEach(b=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));shot.src=b.dataset.img+'.png';shot.alt='OpenReception · '+b.textContent});
+const form=document.querySelector('form'),out=document.querySelector('output');
+form.onchange=()=>out.textContent='';
+form.onsubmit=e=>{e.preventDefault();out.textContent='Sample visitor · '+document.querySelector('#purpose').value+' · '+(document.querySelector('#host').value||'Walk-in')};
+</script></body></html>
