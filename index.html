@@ -9,7 +9,7 @@
 <p>Welcome visitors, book appointments and manage the queue from one Windows workstation, even when the internet goes down.</p>
 <div class="buttons"><a class="action" href="#preview">Explore the app <b>↓</b></a><a href="#visit">Try a check-in <b>↗</b></a></div>
 <div class="tour" id="preview"><div class="tabs" aria-label="Product screenshots">
-<button aria-pressed="true" data-img="overview">Overview</button><button aria-pressed="false" data-img="work-visit">Check-in</button><button aria-pressed="false" data-img="lobby">Lobby</button><button aria-pressed="false" data-img="languages">Languages</button></div>
+<button aria-pressed="true" data-img="overview">Overview</button><button aria-pressed="false" data-img="work-visit">Check-in</button><button aria-pressed="false" data-img="lobby">Lobby</button><button aria-pressed="false" data-img="languages">Languages</button><button aria-pressed="false" data-img="letterhead">Print</button></div>
 <div class="frame"><img id="shot" src="overview.png" alt="Reception dashboard showing the live queue and appointments" width="1280" height="800"></div></div></section>
 <section id="features"><div class="tag">AT THE DESK</div><h2>From arrival to handover</h2>
 <div class="columns"><article><span>01 &nbsp; / &nbsp; ARRIVALS</span><h3>Check in a visitor</h3><p>Choose an employee, a team or a role. For a general enquiry, skip the host and record the reason for the visit.</p></article>
@@ -19,7 +19,7 @@
 <form><h3>New visitor</h3><label>Who are they meeting? (optional)<select id="host"><option>Senior management</option><option>Site supervisor</option><option>Project manager</option><option value="">No specific person</option></select></label><label>Purpose<select id="purpose"><option>Work-related visit</option><option>Interview</option><option>Delivery</option><option>Site visit</option></select></label><button class="action">Preview check-in →</button><output aria-live="polite"></output></form></section>
 <section id="questions"><div class="tag">GOOD TO KNOW</div><h2>Common questions</h2>
 <details><summary>Can I download OpenReception?</summary><p>The Windows x64 evaluation build is currently private and unsigned. Public downloads are not available yet. The product tour above uses fictional records.</p></details>
-<details><summary>Where are records stored?</summary><p>The desktop app uses a local encrypted database tied to the Windows profile. Keep backup recovery codes separate and protect exported reports.</p></details>
+<details><summary>Can I print with my company logo?</summary><p>Upload a PNG or JPEG up to 5 MB in Organization settings. Your company name, logo and contact details appear above the record on paper and PDF. <a href="letterhead.png"><u>Open a sample visitor record</u></a>.</p></details><details><summary>Where are records stored?</summary><p>The desktop app uses a local encrypted database tied to the Windows profile. Keep backup recovery codes separate and protect exported reports.</p></details>
 <details><summary>Which languages are available?</summary><p>Search for English, Hindi, Marathi, Gujarati, Tamil or Spanish on the setup screen. Translation coverage varies. Some labels and advanced screens remain in English.</p></details>
 <details><summary>Can I tailor it to my workplace?</summary><p>Start with one of eleven profiles, including clinics, construction sites and corporate offices. Choose registers and add fields for your team.</p></details></section></main>
 <footer><a class="brand" href="#top"><img alt="" src="mark.png">OpenReception</a><a href="#top">Back to top ↑</a></footer>
@@ -30,3 +30,4 @@ const form=document.querySelector('form'),out=document.querySelector('output');
 form.onchange=()=>out.textContent='';
 form.onsubmit=e=>{e.preventDefault();out.textContent='Sample visitor · '+document.querySelector('#purpose').value+' · '+(document.querySelector('#host').value||'Walk-in')};
 </script></body></html>
+
