@@ -7,7 +7,7 @@
 <main id="top"><section class="hero"><div class="tag"><i></i> WINDOWS DESKTOP &nbsp; / &nbsp; OFFLINE FIRST</div>
 <h1>A calmer <em>front desk.</em></h1>
 <p>Welcome visitors, book appointments and manage the queue from one Windows workstation, even when the internet goes down.</p>
-<div class="buttons"><a class="action" href="#preview">Explore the app <b>↓</b></a><a href="#visit">Try a check-in <b>↗</b></a></div>
+<div class="buttons"><a class="action" href="https://github.com/DevzShaman/OpenReception/releases/tag/v0.2.4">Download for Windows <b>↗</b></a><a href="#visit">Try a check-in <b>↓</b></a></div><small>v0.2.4 · Windows x64 · Unsigned evaluation build · Fictional records only</small>
 <div class="tour" id="preview"><div class="tabs" aria-label="Product screenshots">
 <button aria-pressed="true" data-img="overview">Overview</button><button aria-pressed="false" data-img="work-visit">Check-in</button><button aria-pressed="false" data-img="lobby">Lobby</button><button aria-pressed="false" data-img="languages">Languages</button><button aria-pressed="false" data-img="letterhead">Print</button></div>
 <div class="frame"><img id="shot" src="overview.png" alt="Reception dashboard showing the live queue and appointments" width="1280" height="800"></div></div></section>
@@ -18,11 +18,11 @@
 <section id="visit"><div><div class="tag">INTERACTIVE EXAMPLE</div><h2>Who are they<br>here to see?</h2><p>Try a work visit or a walk-in. This illustration uses fictional details and saves nothing.</p></div>
 <form><h3>New visitor</h3><label>Who are they meeting? (optional)<select id="host"><option>Senior management</option><option>Site supervisor</option><option>Project manager</option><option value="">No specific person</option></select></label><label>Purpose<select id="purpose"><option>Work-related visit</option><option>Interview</option><option>Delivery</option><option>Site visit</option></select></label><button class="action">Preview check-in →</button><output aria-live="polite"></output></form></section>
 <section id="questions"><div class="tag">GOOD TO KNOW</div><h2>Common questions</h2>
-<details><summary>Can I download OpenReception?</summary><p>The Windows x64 evaluation build is currently private and unsigned. Public downloads are not available yet. The product tour above uses fictional records.</p></details>
+<details><summary>Can I download OpenReception?</summary><p>Yes. <a href="https://github.com/DevzShaman/OpenReception/releases/tag/v0.2.4"><u>Open GitHub Releases</u></a> and expand Assets. Choose the setup EXE for most desks, MSI for managed installs or the portable ZIP for a writable folder. Follow the <a href="https://github.com/DevzShaman/OpenReception#install-on-windows"><u>checksum and installation guide</u></a>. These packages are unsigned. Use fictional records only.</p></details>
 <details><summary>Can I print with my company logo?</summary><p>Upload a PNG or JPEG up to 5 MB in Organization settings. Your company name, logo and contact details appear above the record on paper and PDF. <a href="letterhead.png"><u>Open a sample visitor record</u></a>.</p></details><details><summary>Where are records stored?</summary><p>The desktop app uses a local encrypted database tied to the Windows profile. Keep backup recovery codes separate and protect exported reports.</p></details>
 <details><summary>Which languages are available?</summary><p>Search for English, Hindi, Marathi, Gujarati, Tamil or Spanish on the setup screen. Translation coverage varies. Some labels and advanced screens remain in English.</p></details>
 <details><summary>Can I tailor it to my workplace?</summary><p>Start with one of eleven profiles, including clinics, construction sites and corporate offices. Choose registers and add fields for your team.</p></details></section></main>
-<footer><a class="brand" href="#top"><img alt="" src="mark.png">OpenReception</a><a href="#top">Back to top ↑</a></footer>
+<footer><a class="brand" href="#top"><img alt="" src="mark.png">OpenReception</a><a href="https://github.com/DevzShaman/OpenReception">GitHub ↗</a><a href="#top">Back to top ↑</a></footer>
 <script>
 const shot=document.querySelector('#shot'),buttons=document.querySelectorAll('.tabs button');
 buttons.forEach(b=>b.onclick=()=>{buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));shot.src=b.dataset.img+'.png';shot.alt='OpenReception · '+b.textContent});
@@ -30,4 +30,3 @@ const form=document.querySelector('form'),out=document.querySelector('output');
 form.onchange=()=>out.textContent='';
 form.onsubmit=e=>{e.preventDefault();out.textContent='Sample visitor · '+document.querySelector('#purpose').value+' · '+(document.querySelector('#host').value||'Walk-in')};
 </script></body></html>
-
